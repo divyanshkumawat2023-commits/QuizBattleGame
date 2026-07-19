@@ -1,16 +1,4 @@
 <?php
-include("config/db.php");
+header("Location: register.php");
+exit;
 ?>
-
-<!DOCTYPE html>
-<html>
-<head>
-    <title>Quiz Battle Game</title>
-</head>
-<body>
-
-<h1>Quiz Battle Game</h1>
-<p>Database Connected Successfully! 🎉</p>
-
-</body>
-</html>
